@@ -1,0 +1,16 @@
+this is the index
+-------------
+
+Markdown files:
+
+.. toctree::
+   :glob:
+
+   markdown
+
+RST files:
+
+.. toctree::
+   :glob:
+
+   rst
